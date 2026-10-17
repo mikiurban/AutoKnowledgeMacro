@@ -25,6 +25,7 @@ local ALCHEMY_PK_ITEMS = {
   263454, -- Thalassian Alchemist's Notebook
   -- Master Surplus Reagents
   260534,
+  274500, -- Demystifyin': Alchemy
 }
 local BLACKSMITH_PK_ITEMS = {
   -- MID Treasures
@@ -52,6 +53,7 @@ local BLACKSMITH_PK_ITEMS = {
   263455, -- Thalassian Blacksmith's Journal
   -- Master Surplus Reagents
   260536,
+  274515, -- Demystifyin': Blacksmithing
 }
 local ENCHANTING_PK_ITEMS = {
   -- MID Treasures
@@ -85,6 +87,7 @@ local ENCHANTING_PK_ITEMS = {
   267655, -- Brimming Mana Shard
   -- Master Surplus Reagents
   260537,
+  274511, -- Demystifyin': Enchanting
 }
 local ENGINEERING_PK_ITEMS = {
   -- MID Treasures
@@ -112,6 +115,7 @@ local ENGINEERING_PK_ITEMS = {
   263456, -- Thalassian Engineer's Notepad 
   -- Master Surplus Reagents
   260538,
+  274516, -- Demystifyin': Engineering
 }
 local HERBALISM_PK_ITEMS = {
   -- Weekly Profession Drops
@@ -139,6 +143,7 @@ local HERBALISM_PK_ITEMS = {
   263462, -- Thalassian Herbalist's Notes
   -- Master Surplus Reagents
   260539,
+  274513, -- Demystifyin': Herbalism
 }
 local INSCRIPTION_PK_ITEMS = {
   -- MID Treasures
@@ -166,6 +171,7 @@ local INSCRIPTION_PK_ITEMS = {
   263457, -- Thalassian Scribe's Journal
   -- Master Surplus Reagents
   260540,
+  274514, -- Demystifyin': Inscription
 }
 local JEWELCRAFTING_PK_ITEMS = {
   -- MID Treasures
@@ -193,6 +199,7 @@ local JEWELCRAFTING_PK_ITEMS = {
   263458, -- Thalassian Jewelcrafter's Notebook
   -- Master Surplus Reagents
   260541,
+  274510, -- Demystifyin': Jewelcrafting
 }
 local LEATHERWORKING_PK_ITEMS = {
   -- MID Treasures  
@@ -220,6 +227,7 @@ local LEATHERWORKING_PK_ITEMS = {
   263459, -- Thalassian Leatherworker's Journal
   -- Master Surplus Reagents
   260542,
+  274507, -- Demystifyin': Leatherworking
 }
 local MINING_PK_ITEMS = {
   -- Weekly Profession Drops
@@ -247,6 +255,7 @@ local MINING_PK_ITEMS = {
   263463, -- Thalassian Miner's Notes
   -- Master Surplus Reagents
   260543,
+  274509, -- Demystifyin': Mining
 }
 local SKINNING_PK_ITEMS = {
   -- Profession drops
@@ -271,6 +280,7 @@ local SKINNING_PK_ITEMS = {
   263461, -- Thalassian Skinner's Notes
   -- Master Surplus Reagents
   260544,
+  274508, -- Demystifyin': Skinning
 }
 local TAILORING_PK_ITEMS = {
   -- MID Treasures
@@ -298,6 +308,7 @@ local TAILORING_PK_ITEMS = {
   263460, -- Thalassian Tailor's Notebook
   -- Master Surplus Reagents
   260545,
+  274512, -- Demystifyin': Tailoring
 }
 local ALL_PROFESSION_ITEMS = {
   227713, -- Artisan's Consortium Payout
